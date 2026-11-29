@@ -658,6 +658,10 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [swiftlysingh/excalidraw-cli](https://github.com/swiftlysingh/excalidraw-cli/tree/main/skills/excalidraw-cli) - Turn a text DSL, JSON, or Graphviz DOT into an editable, auto-laid-out Excalidraw diagram
 - [ukorvl/lightweight-charts-react-components](https://github.com/ukorvl/lightweight-charts-react-components/tree/main/skills/lightweight-charts-react-components) - React financial-chart integration recipes for coding agents
 - [armanckeser/github-stars-organizer](https://github.com/armanckeser/stard/tree/main/skills/github-stars-organizer) - Search your GitHub stars before suggesting a library; sort and prune stars
+- [Tomsabay/dialectic-agent-kit](https://github.com/Tomsabay/dialectic-agent-kit) - Zero-dependency deterministic `±4`-line verbatim source-citation verifier, consensus fast-path router, and Git ancestry leakage linter for multi-agent debugging
+- [Tomsabay/vibe-security-guard](https://github.com/Tomsabay/vibe-security-guard) - 20ms offline 16-rule pre-launch static security scanner for Cursor, Bolt, Lovable, Next.js App Router, and Claude Code apps
+- [Tomsabay/quant-backtest-guard](https://github.com/Tomsabay/quant-backtest-guard) - 20ms Python AST backtest linter catching 10 look-ahead bias, scaler leakage, survivorship, and A-share T+1/limit-up traps
+- [Tomsabay/ios-appstore-preflight](https://github.com/Tomsabay/ios-appstore-preflight) - 50ms static App Store review preflight auditing Swift and Info.plist against 12 Apple Guideline 2.1/3.1.1/4.8/5.1.1 rejection traps
 - [Innei/ryugi](https://github.com/Innei/ryugi) - Agent-drawn artboards, design docs, slides and verify pages; comments go back to the agent
 - [orbi-build/orbi](https://github.com/orbi-build/orbi/tree/main/integrations/claude-plugin/skills) - Draft and suggest GitHub Issues an AI agent can deliver as reviewed PRs
 - [ateymoori/android-ui-check](https://github.com/ateymoori/oh-my-android/tree/main/skills/android-ui-check) - Drive and check an Android app's UI on the emulator through Oh My Android MCP tools
