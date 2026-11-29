@@ -792,6 +792,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [LazyAGI/workflow-agent-kit](https://github.com/LazyAGI/LazyMind/tree/main/skills/workflow-agent-kit) - Inspect durable LazyMind workflow tasks and review their output artifacts through MCP
 - [Vladimir-Human/ru-marketplace-mcp](https://github.com/Vladimir-Human/ru-marketplace-mcp) - Search, product cards, reviews and price comparison across 12 Russian and Chinese marketplaces
 - [deapi-ai/claude-code-skills](https://github.com/deapi-ai/claude-code-skills) - AI media generation: images, video, speech, music, transcription and OCR via the deAPI.ai API
+- [lumimusic-ai/lumimusic-producer](https://github.com/lumimusic-ai/lumimusic-mcp/tree/main/skills/lumimusic-producer) - End-to-end AI music production playbook for LumiMusic Remote MCP: song generation across 7 AI models, remixing, stem separation, audio analysis, and mastering.
 </details>
 
 <details>
