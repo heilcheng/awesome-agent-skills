@@ -757,6 +757,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 
 - [tubeagentkit/youtube-transcript-skills](https://github.com/tubeagentkit/youtube-transcript-skills) - Fetch YouTube transcripts, search videos/channels, browse channels, and extract playlists via getyoutubetranscript.com's free-tier API
 - [video-db/skills](https://github.com/video-db/skills) - VideoDB lets an AI agent watch, search and clip video. Works in Claude, ChatGPT, Claude Code, Cursor and any MCP client.
+- [gdfsdjj145/starveil-comic-skill](https://github.com/gdfsdjj145/starveil-comic-skill) - 6 MIT comic & visual storytelling skills (5 work 100% offline: script-to-panels, git-changelog 4-panel comics, 0..1 bubble QA repair, 6-language manga translation, indie game cutscene comics + optional zero-MCP studio CLI)
 </details>
 
 <details>
