@@ -47,6 +47,7 @@ That's it. No installation. No configuration. No coding required.
   - [Marketing](#marketing)
   - [Career](#career)
   - [Productivity and Collaboration](#productivity-and-collaboration)
+  - [Finance and Trading](#finance-and-trading)
   - [Development and Testing](#development-and-testing)
   - [Context Engineering](#context-engineering)
   - [Crypto and Market Data](#crypto-and-market-data)
@@ -593,6 +594,12 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [tt-a1i/archify](https://github.com/tt-a1i/archify/tree/main/archify) - Turn ideas, plans, workflows, or code into interactive HTML diagrams (10 types) and explainers
 - [Koloyaaa/foreign-academic-translator](https://github.com/Koloyaaa/academic-translation-toolkit) - Translate foreign academic handouts into Chinese with subject glossaries and multi-format export
 - [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) - Research any topic across Reddit, X, YouTube, HN, Polymarket, and the web from the last 30 days
+</details>
+
+<details>
+<summary><strong>Finance and Trading</strong></summary>
+
+- [ego-protocol/tbd-vote-cli](https://github.com/ego-protocol/tbd-vote-cli) - Trade on TBD, a Solana-based prediction market for human opinions, via the `@tbd-vote/cli` package; defers to an [AGENTS.md](https://www.tbd.vote/agents/AGENTS.md) spec for autonomous-loop instructions and HTTP fallback
 </details>
 
 <details>
