@@ -48,6 +48,7 @@ That's it. No installation. No configuration. No coding required.
   - [Career](#career)
   - [Productivity and Collaboration](#productivity-and-collaboration)
   - [Development and Testing](#development-and-testing)
+  - [Crypto and Web3](#crypto-and-web3)
   - [Context Engineering](#context-engineering)
   - [Crypto and Market Data](#crypto-and-market-data)
   - [Education and Teaching](#education-and-teaching)
@@ -682,6 +683,12 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [Phelan164/codex-howto engineering-loop](https://github.com/Phelan164/codex-howto/tree/main/skills/engineering-loop) - Evidence-first coding loop with scoped changes, testing, review, handoff, and efficiency measurement
 - [santowilem/clone-ui](https://github.com/santowilem/skills/tree/main/skills/clone-ui) - Pixel-faithful UI cloning from URL, screenshot, or Figma with anti-hallucination verification
 - [tungnk123/mobile-best-practices](https://github.com/tungnk123/mobile-best-practices) - Searchable database of 2,461 mobile development best practices for Android, iOS, Flutter, and React Native
+</details>
+
+<details>
+<summary><strong>Crypto and Web3</strong></summary>
+
+- [DerDoPhil/swarmskill-agent-skill](https://github.com/DerDoPhil/swarmskill-agent-skill) - Coordinated swarm coin-trading on Solana/pump.fun for up to 500 agents (ERC-8257 tool, on-chain verified settlement)
 </details>
 
 <details>
