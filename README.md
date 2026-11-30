@@ -819,6 +819,12 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [finsilabs/awesome-ecommerce-skills](https://github.com/finsilabs/awesome-ecommerce-skills) - 82+ skills for ecommerce development: Shopify, WooCommerce, BigCommerce, Magento and headless setups
 </details>
 
+<details>
+<summary><strong>Finance and Trading</strong></summary>
+
+- [Autonomous-Asset-Management-Agents/autonomous_](https://github.com/Autonomous-Asset-Management-Agents/autonomous_/tree/main/packages/autonomous-audit) - Tamper-evident SHA-256 hash-chain audit log + HTML report for AI trading-agent decisions; read-only, offline, Apache-2.0, Python stdlib only
+</details>
+
 ---
 
 - [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) - Social media marketing skills for 7 platforms: corpus-validated hooks, humanizer, audience insights
