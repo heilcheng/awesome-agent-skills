@@ -1007,6 +1007,7 @@ if __name__ == "__main__":
 - [MCP Official Documentation](https://modelcontextprotocol.io/) — The open standard
 - [Build your first MCP Server](https://modelcontextprotocol.io/docs/first-server) — Python/TypeScript guide
 - [MCP Server Examples](https://github.com/modelcontextprotocol/servers) — Official server implementations
+- [OpenRouter LLM Pricing MCP](https://github.com/theluckystrike/openrouter-llm-pricing-mcp) — Zero-key MCP server for live LLM model pricing, context limits, and catalog comparison
 
 ---
 
