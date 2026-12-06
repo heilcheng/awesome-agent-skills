@@ -822,6 +822,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 ---
 
 - [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) - Social media marketing skills for 7 platforms: corpus-validated hooks, humanizer, audience insights
+- [lonyness/gpt6-prompt-dovahzul](https://github.com/lonyness/gpt6-prompt-dovahzul) - Codex-dialect prompt architect skill with anti-compaction disk ledger, 13 scenario skeletons, and mechanical prompt linter/reconciler scripts
 
 ## Skill Quality Standards
 
