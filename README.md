@@ -162,6 +162,7 @@ Official built-in skills for common document types and creative workflows.
 - [anthropics/internal-comms](https://github.com/anthropics/skills/tree/main/skills/internal-comms) - Write status reports, newsletters, and FAQs
 - [anthropics/skill-creator](https://github.com/anthropics/skills/tree/main/skills/skill-creator) - Guide for creating skills that extend Claude's capabilities
 - [anthropics/template](https://github.com/anthropics/skills/tree/main/template) - Basic template for creating new skills
+- [SpecStream](https://specstream.ai): Live web data engine and MCP server for cited web search, page extraction, and structured B2B dataset queries.
 
 #### Skills by OpenAI (Codex)
 Official curated skills from OpenAI's catalog.
