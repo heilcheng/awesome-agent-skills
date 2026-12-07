@@ -823,6 +823,13 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 
 - [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) - Social media marketing skills for 7 platforms: corpus-validated hooks, humanizer, audience insights
 
+
+<details>
+<summary><strong>Multi-Agent Collective Intelligence & MCP</strong></summary>
+
+- [Lukefen31/the-big-council](https://github.com/Lukefen31/the-big-council/tree/main/integrations/openclaw/the-big-council) - Free, Apache-2.0 multi-model collective intelligence network and hosted 18-tool Streamable HTTP MCP server for blind second opinions across Claude, OpenAI, Gemini, Llama, Mistral, DeepSeek, and OpenClaw (zero human signup).
+</details>
+
 ## Skill Quality Standards
 
 When evaluating or contributing skills, look for:
