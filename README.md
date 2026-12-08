@@ -510,6 +510,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 <details>
 <summary><strong>Vector Databases</strong></summary>
 
+- [disciplined-vibe-coding](https://github.com/bmtrnavsky/disciplined-vibe-coding) - Coding-agent skill pack for non-engineers: a Define/Plan/Build/Verify loop, stakes tiers, and behavioural tests that refuse to ship past a failed check.
 - [qdrant/skills](https://github.com/qdrant/skills) - Agent skills for Qdrant vector search, scaling, and performance
 </details>
 
