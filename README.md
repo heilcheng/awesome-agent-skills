@@ -682,6 +682,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [Phelan164/codex-howto engineering-loop](https://github.com/Phelan164/codex-howto/tree/main/skills/engineering-loop) - Evidence-first coding loop with scoped changes, testing, review, handoff, and efficiency measurement
 - [santowilem/clone-ui](https://github.com/santowilem/skills/tree/main/skills/clone-ui) - Pixel-faithful UI cloning from URL, screenshot, or Figma with anti-hallucination verification
 - [tungnk123/mobile-best-practices](https://github.com/tungnk123/mobile-best-practices) - Searchable database of 2,461 mobile development best practices for Android, iOS, Flutter, and React Native
+- [MoyuFamily/ai-relay-skill](https://github.com/MoyuFamily/ai-relay-skill) - Deploy and operate AI Relay, a personal multi-relay AI API gateway (OpenAI, Claude, Gemini Native) with Tier failover, 429 cooldown, and zero-pollution local CLI for Claude Code, Codex, and Antigravity
 </details>
 
 <details>
