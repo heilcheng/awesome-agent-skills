@@ -463,6 +463,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 ### Security & Web Intelligence
 
 #### Skills by Trail of Bits
+- [OLEG Verification & Security Audit (x402 MCP)](https://github.com/foredstudio/oleg-x402-tools) - Remote Streamable HTTP MCP server (`https://x402.fored.id/mcp`) offering 173 security, TLS/DNS, smart-contract, and web3 verification tools via HTTP 402 (Base USDC micropayments, `.well-known/x402` & `.well-known/mcp/server-card.json`).
 - [trailofbits/audit-context-building](https://github.com/trailofbits/skills/tree/main/plugins/audit-context-building/skills/audit-context-building) - Deep architectural context via granular code analysis
 - [trailofbits/building-secure-contracts](https://github.com/trailofbits/skills) - Smart contract security toolkit for 6 blockchains
 - [trailofbits/modern-python](https://github.com/trailofbits/skills/tree/main/plugins/modern-python/skills/modern-python) - Modern Python tooling with uv, ruff, and pytest
