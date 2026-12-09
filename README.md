@@ -423,6 +423,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [coreyhaines31/page-cro](https://github.com/coreyhaines31/marketingskills) - Improve conversion rates on marketing pages
 - [coreyhaines31/pricing-strategy](https://github.com/coreyhaines31/marketingskills/tree/main/skills/pricing) - Define pricing and packaging for SaaS
 - [coreyhaines31/social-content](https://github.com/coreyhaines31/marketingskills/tree/main/skills/social) - Create and schedule social media content
+- **[Kitchen-Technologies/abm-skills](https://github.com/Kitchen-Technologies/abm-skills)** - 120 account-based marketing skills for B2B SaaS: buying committee mapping, ad creative, intent signals, multi-channel playbooks. *By [@Kitchen-Technologies](https://github.com/Kitchen-Technologies)*
 </details>
 
 <details>
