@@ -757,6 +757,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 
 - [tubeagentkit/youtube-transcript-skills](https://github.com/tubeagentkit/youtube-transcript-skills) - Fetch YouTube transcripts, search videos/channels, browse channels, and extract playlists via getyoutubetranscript.com's free-tier API
 - [video-db/skills](https://github.com/video-db/skills) - VideoDB lets an AI agent watch, search and clip video. Works in Claude, ChatGPT, Claude Code, Cursor and any MCP client.
+- [hanlin-luo/cardpress](https://github.com/hanlin-luo/cardpress) - Zero-dependency Markdown/JSON to 2x Retina editorial card & carousel renderer (6 themes, 9 layouts, 4 aspect ratios, offline Web Studio + pure Python stdlib CLI + Agent Skill)
 </details>
 
 <details>
