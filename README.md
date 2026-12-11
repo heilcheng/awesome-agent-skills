@@ -822,6 +822,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 ---
 
 - [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) - Social media marketing skills for 7 platforms: corpus-validated hooks, humanizer, audience insights
+- [stjmelliott/exspeedite-agent-skills](https://github.com/stjmelliott/exspeedite-agent-skills) - 8 SHA-256 verified North America freight, TMS, ANSI X12 EDI, FMCSA Carrier Fraud Shield, U.S.-Canada IFTA, intermodal drayage, and bulk scale ticket skills paired with live zero-auth MCP v1.5.0 and A2A v1.0 endpoints
 
 ## Skill Quality Standards
 
