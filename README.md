@@ -817,12 +817,12 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [off-grid-ai/skills](https://github.com/off-grid-ai/skills) - 49 skills for real-app testing, design review, legacy codebases and deploys
 - [dpearson2699/swift-ios-skills](https://github.com/dpearson2699/swift-ios-skills) - Skills for iOS 26+, Swift 6.2, SwiftUI, SwiftData, StoreKit, concurrency, and networking
 - [finsilabs/awesome-ecommerce-skills](https://github.com/finsilabs/awesome-ecommerce-skills) - 82+ skills for ecommerce development: Shopify, WooCommerce, BigCommerce, Magento and headless setups
+- [stjmelliott/exspeedite-agent-skills](https://github.com/stjmelliott/exspeedite-agent-skills) - 8 freight & TMS skills: X12 EDI, FMCSA Fraud Shield, IFTA, drayage, scale tickets & MCP/A2A
 </details>
 
 ---
 
 - [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) - Social media marketing skills for 7 platforms: corpus-validated hooks, humanizer, audience insights
-- [stjmelliott/exspeedite-agent-skills](https://github.com/stjmelliott/exspeedite-agent-skills) - 8 SHA-256 verified North America freight, TMS, ANSI X12 EDI, FMCSA Carrier Fraud Shield, U.S.-Canada IFTA, intermodal drayage, and bulk scale ticket skills paired with live zero-auth MCP v1.5.0 and A2A v1.0 endpoints
 
 ## Skill Quality Standards
 
