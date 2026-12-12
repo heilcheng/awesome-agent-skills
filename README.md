@@ -459,6 +459,8 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 </details>
 
 ---
+- [FlicLabs/mcpmails-mcp](https://github.com/FlicLabs/mcpmails-mcp/tree/main/skills/mcpmails-physical) - Send real physical USPS mail (4x6/6x9 photo postcards, First-Class letters, Certified Mail with Electronic Return Receipt, checks, bulk CSV, EDDM drops) and run physical ABM QR campaigns over Streamable HTTP MCP with Stripe or HTTP x402 Base USDC.
+
 
 ### Security & Web Intelligence
 
