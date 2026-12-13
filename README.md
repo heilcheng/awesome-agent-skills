@@ -769,7 +769,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [Echolonius/safe-agent-commerce](https://github.com/Echolonius/the-penniless-agent/tree/main/skills/safe-agent-commerce) - Safety rules for agents that earn or spend money: check payment proof before doing any work
 - [goul4rt/lgpd-skills](https://github.com/goul4rt/lgpd-skills) - Audit and implement LGPD (Brazil data protection) and ECA Digital compliance in code
 - [sandhiveio/How-Could-I-Be-Hacked](https://github.com/sandhiveio/How-Could-I-Be-Hacked) - Local PR security checks adapted from real open-source reviews
-</details>
+- [trustabl/trustabl-scan](https://github.com/trustabl/agent-reliability-analyzer/tree/main/skills/trustabl-scan) - Scans AI agent and MCP server code for reliability and safety gaps with deterministic rules</details>
 
 <details>
 <summary><strong>Integration and Automation</strong></summary>
