@@ -741,6 +741,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [jangtrinh/design-os-3d-blender](https://github.com/jangtrinh/design-os-3d-blender) - Free skills and MCP server for modelling, verifying and rendering 3D in headless Blender
 - [jangtrinh/design-os-studio](https://github.com/jangtrinh/design-os-studio) - Free design skills for DESIGN:OS Studio, a GPU interface design tool with code output
 - [marvtub/takes-video-edit](https://github.com/marvtub/takes-public/tree/main/skills/takes-video-edit) - Cut, caption and reframe talking-head takes in the Takes Mac app, from your agent
+- [Kirandai/veida-agent-skill](https://github.com/Kirandai/veida-agent-skill) - Unlimited free AI image generator skill for Claude Code, Codex, and Cursor using [Veida AI](https://veida.ai/) Streamable HTTP MCP (`https://veida.ai/api/mcp`) and two-half photo editing prompts.
 </details>
 
 <details>
