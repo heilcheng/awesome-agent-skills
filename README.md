@@ -486,6 +486,13 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [firecrawl/firecrawl-competitive-intel](https://github.com/firecrawl/skills/tree/main/skills/workflows/firecrawl-competitive-intel) - Track competitor pricing, features, and changelogs
 - [firecrawl/skills](https://github.com/firecrawl/skills) - Full collection: core, workflow, and build skills for Firecrawl
 
+#### Skills by ARC Open Governance
+- [arc-open-governance/arc-examiner](https://github.com/arc-open-governance/arc-standard-library/tree/main/skills/arc-examiner) - Examine local case bundles, verify consequential claims, and inspect public ARC cases over MCP
+- [arc-open-governance/arc-check-my-work](https://github.com/arc-open-governance/arc-standard-library/tree/main/skills/arc-check-my-work) - Pre-delivery examination separating verified served bytes from unverified assumptions
+- [arc-open-governance/consequence-boundary-audit](https://github.com/arc-open-governance/arc-standard-library/tree/main/skills/consequence-boundary-audit) - Reproduce revocation and consequence-boundary checks for autonomous agent tool calls
+- [arc-open-governance/arc-handoff-review](https://github.com/arc-open-governance/arc-standard-library/tree/main/skills/arc-handoff-review) - Audit multi-agent and cross-session work handoffs for target pins, authority scope, and stop rules
+- [arc-open-governance/arc-standard-library](https://github.com/arc-open-governance/arc-standard-library) - Full collection: 33 examined skills and Open Alignment Values spanning all 10 domains of consequential computation (`npx skills add arc-open-governance/arc-standard-library`)
+
 <details>
 <summary><strong>Skills by Microsoft</strong></summary>
 
