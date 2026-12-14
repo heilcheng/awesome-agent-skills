@@ -708,6 +708,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [yulongwu-x/BriefCheck](https://github.com/yulongwu-x/BriefCheck) - Review PRs against issue acceptance criteria and verify diff line citations deterministically
 - [hermes-labs-ai/lintlang](https://github.com/hermes-labs-ai/lintlang/tree/main/skills/lintlang) - Check agent instructions for ambiguous tools and missing stop conditions offline
 - [alebgl77/agent-evaluation](https://github.com/alebgl77/claude-inc/tree/main/skills/agent-evaluation) - Compare paired runs with and without a skill, including negative controls and per-task regressions
+- [gal064/muxflow](https://github.com/gal064/muxflow/tree/main/skills/muxflow) - Find, inspect, and resume coding-agent sessions on your Muxflow hosts.
 </details>
 
 <details>
