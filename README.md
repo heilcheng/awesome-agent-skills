@@ -792,6 +792,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [LazyAGI/workflow-agent-kit](https://github.com/LazyAGI/LazyMind/tree/main/skills/workflow-agent-kit) - Inspect durable LazyMind workflow tasks and review their output artifacts through MCP
 - [Vladimir-Human/ru-marketplace-mcp](https://github.com/Vladimir-Human/ru-marketplace-mcp) - Search, product cards, reviews and price comparison across 12 Russian and Chinese marketplaces
 - [deapi-ai/claude-code-skills](https://github.com/deapi-ai/claude-code-skills) - AI media generation: images, video, speech, music, transcription and OCR via the deAPI.ai API
+- [ClawCall-Dev/ClawCall](https://github.com/ClawCall-Dev/ClawCall/tree/master/skill) - Places real US phone calls via hosted MCP, navigates menus, waits on hold, and returns transcripts
 </details>
 
 <details>
