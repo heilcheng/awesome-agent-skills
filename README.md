@@ -705,6 +705,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [akseolabs-seo/cinematic-ui](https://github.com/akseolabs-seo/cinematic-ui) - Plan websites like a film: director, shot list, then screen the rendered frames
 - [andreabuttarelli/feega](https://github.com/andreabuttarelli/feega/tree/main/skills/feega) - Set up visual editing for a running web app and write markup Feega can edit back
 - [yulongwu-x/BriefCheck](https://github.com/yulongwu-x/BriefCheck) - Review PRs against issue acceptance criteria and verify diff line citations deterministically
+- [hermes-labs-ai/lintlang](https://github.com/hermes-labs-ai/lintlang/tree/main/skills/lintlang) - Check agent instructions for ambiguous tools and missing stop conditions offline
 </details>
 
 <details>
