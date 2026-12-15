@@ -817,6 +817,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [off-grid-ai/skills](https://github.com/off-grid-ai/skills) - 49 skills for real-app testing, design review, legacy codebases and deploys
 - [dpearson2699/swift-ios-skills](https://github.com/dpearson2699/swift-ios-skills) - Skills for iOS 26+, Swift 6.2, SwiftUI, SwiftData, StoreKit, concurrency, and networking
 - [finsilabs/awesome-ecommerce-skills](https://github.com/finsilabs/awesome-ecommerce-skills) - 82+ skills for ecommerce development: Shopify, WooCommerce, BigCommerce, Magento and headless setups
+- [shangliy/VeriLoop](https://github.com/shangliy/VeriLoop) - 98 skills and a zero-dependency Python stdlib verification kernel (G1–G10) for autonomous research: log-to-LaTeX numeric binding, citation quarantine, anti-Goodhart editing guards, and monotonic rollback
 </details>
 
 ---
