@@ -731,6 +731,8 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [NoizAI/skills](https://github.com/NoizAI/skills) - Human-like TTS skills with tested speaking styles, emotional tone, and local or cloud voice backends
 - [jangtrinh/design-os](https://github.com/jangtrinh/design-os) - Free design skills and verification gates for Claude Code, Codex, Gemini CLI and Antigravity
 - [vargHQ/how-to-make-ai-video](https://github.com/vargHQ/skills/tree/main/how-to-make-ai-video) - How to make any AI video: find the skill, the options to show and the steps. No key needed.
+- [mofa-si/chatimg-skills](https://github.com/mofa-si/chatimg-skills) - Consistent AI character studio, Nano Banana 3 product assets, and 4-model blind comparison (Nano Banana 3, Seedream 5.5, GPT Image 2.6, FLUX 3.1) via hosted ChatImg MCP
+- [mofa-si/sunomv-skill](https://github.com/mofa-si/sunomv-skill) - Turn a Suno song or audio link into a lyric-synced music video step by step (storyboard stills, animated clips, lip sync, MP4 export) via hosted SunoMV MCP
 - [liyupi/memecub](https://github.com/liyupi/memecub) - Search memes, GIFs and Chinese 表情包 by feeling, and place them into articles
 - [krisyangdev/motionboard](https://github.com/krisyangdev/motionboard) - Make launch films from 38 Apple and Linear shot recipes, rebuilt in HyperFrames (HTML + GSAP).
 - [0xS4N4TG/kinetograph](https://github.com/0xS4N4TG/kinetograph/tree/main/packages/cli/skills/kinetograph) - Write, check and render Remotion-style TypeScript videos without a browser
