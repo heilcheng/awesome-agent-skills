@@ -364,6 +364,9 @@ Install from [Simon-He95/markstream-vue](https://github.com/Simon-He95/markstrea
 #### Skills by Typefully
 - [typefully/typefully](https://github.com/typefully/agent-skills/tree/main/skills/typefully) - Create, schedule, and publish social media content
 
+#### Skills by Deviantly
+- [deviationlab/deviantly-claude-plugin](https://github.com/deviationlab/deviantly-claude-plugin) - Ecommerce product research plugin and 3 Claude skills (`ecommerce-product-research`, `pod-winner-research`, `dropship-saturation-audit`) backed by a remote MCP server for dropshipping, Print-on-Demand (POD), Shopify, and TikTok Shop.
+
 #### Skills by SocialClaw
 - [ndesv21/socialclaw](https://github.com/ndesv21/socialclaw) - Schedule and publish social media posts across 13 platforms (X, LinkedIn, Instagram, Facebook Pages, TikTok, Discord, Telegram, YouTube, Reddit, WordPress, Pinterest) via a single workspace API key.
 
