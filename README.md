@@ -750,6 +750,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [manavmishra/ZeroSlop](https://github.com/manavmishra/ZeroSlop) - Flags stock AI phrasing, guides the edit, checks names, numbers, quotes and links
 - [federicodeponte/autonomous-research](https://github.com/federicodeponte/opendraft/tree/master/skills/autonomous-research) - Drafts research papers and literature reviews from one topic, with checked DOIs
 - [duyunzhoudyz/gongwen](https://github.com/duyunzhoudyz/dyz-gongwen-skills/tree/main/skills/gongwen) - Chinese official document writing: drafting, review, GB/T 9704 formatting; no fabrication
+- [naheel0/dev-skills](https://github.com/naheel0/dev-skills) - Nine skills for planning, drafting, humanizing, and auditing dev.to posts
 </details>
 
 <details>
