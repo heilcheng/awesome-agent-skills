@@ -792,6 +792,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [LazyAGI/workflow-agent-kit](https://github.com/LazyAGI/LazyMind/tree/main/skills/workflow-agent-kit) - Inspect durable LazyMind workflow tasks and review their output artifacts through MCP
 - [Vladimir-Human/ru-marketplace-mcp](https://github.com/Vladimir-Human/ru-marketplace-mcp) - Search, product cards, reviews and price comparison across 12 Russian and Chinese marketplaces
 - [deapi-ai/claude-code-skills](https://github.com/deapi-ai/claude-code-skills) - AI media generation: images, video, speech, music, transcription and OCR via the deAPI.ai API
+- [GenMagic Media Skill & MCP](https://genmagic.co/.well-known/skills/index.json) - Pay-as-you-go AI video (Veo 3.1, Seedance 2.5, Wan 3.0, HappyWan), image (Nano Banana 3, FLUX 3, Seedream 5.5, Recraft V4.1 Vector), music (Lyria 4), and speech via OpenAI-compatible API, MIT MCP server ([genmagic-mcp](https://github.com/yumaheymans/genmagic-mcp)), and keyless MPP/x402
 </details>
 
 <details>
