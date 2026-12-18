@@ -136,6 +136,7 @@ npx skills remove [skill-name]     # Uninstall skills
 | Gemini CLI | [geminicli.com](https://geminicli.com/docs/cli/skills/) |
 | Junie | [junie.jetbrains.com](https://junie.jetbrains.com/docs/agent-skills.html) |
 | Autohand Code | [github.com/autohandai/code-cli](https://github.com/autohandai/code-cli) |
+| Gold VM Manager | [goldvmmanager.com](https://goldvmmanager.com) |
 
 ---
 
