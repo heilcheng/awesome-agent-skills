@@ -423,6 +423,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [coreyhaines31/page-cro](https://github.com/coreyhaines31/marketingskills) - Improve conversion rates on marketing pages
 - [coreyhaines31/pricing-strategy](https://github.com/coreyhaines31/marketingskills/tree/main/skills/pricing) - Define pricing and packaging for SaaS
 - [coreyhaines31/social-content](https://github.com/coreyhaines31/marketingskills/tree/main/skills/social) - Create and schedule social media content
+- [traxy-ai/traxy-plugin](https://github.com/traxy-ai/traxy-plugin) - B2B GTM skills and remote MCP server for ICP lead discovery and outbound
 </details>
 
 <details>
