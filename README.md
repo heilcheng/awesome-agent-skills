@@ -553,6 +553,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [adkit/ads-skills](https://github.com/adkit/ads-skills) - Create, edit and report on campaigns on 8 ad platforms through the AdKit MCP, saved as drafts
 - [backtrue/thinkwithblack-skill](https://github.com/backtrue/thinkwithblack-skill) - 365 bilingual marketing skills for ads, pricing, contribution margin, and repeat purchases.
 - [Affitor/affiliate-skills](https://github.com/Affitor/affiliate-skills) - 52 affiliate marketing skills: program research, content, landing pages, and tracking
+- [traxy-ai/traxy-plugin](https://github.com/traxy-ai/traxy-plugin) - B2B GTM skills and remote MCP server for ICP lead discovery and outbound
 </details>
 
 <details>
