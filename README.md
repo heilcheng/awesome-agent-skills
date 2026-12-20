@@ -521,7 +521,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [rhiever/evident-charts](https://github.com/rhiever/evident-charts/tree/main/skills/evident-charts) - Makes and critiques charts and checks the rendered image for errors
 - [antvis/ava](https://github.com/antvis/AVA/tree/ai/skills/ava) - Query files and databases, reuse business definitions, and generate interactive charts
 - [muend/geoai-skills](https://github.com/muend/geoai-skills) - 18 geospatial AI skills: CRS, leakage and validity checks before claims
-- [jaakla/openmapstack-skills](https://jaakla.github.io/openmapstack-skills/) - Opinionated set of pro skills for geospatial analysis, with open source tools and open data. A companion CLI validates a project and reruns it.
+- [jaakla/openmapstack-skills](https://jaakla.github.io/openmapstack-skills/) - Opinionated set of pro skills for well-defined geospatial analysis, open source tools and open data. 
 </details>
 
 <details>
