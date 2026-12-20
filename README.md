@@ -822,6 +822,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 ---
 
 - [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) - Social media marketing skills for 7 platforms: corpus-validated hooks, humanizer, audience insights
+- **[XO English Corpus Skill](https://github.com/xoenglish/xoenglish-mcp/tree/main/skills/xoenglish)** - Query 4.84M+ real timestamped English sentences across TV, movies, TED talks, and classic books with 4-register diagnostics and pronoun-slot matching.
 
 ## Skill Quality Standards
 
