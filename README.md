@@ -194,7 +194,7 @@ Install via [google-gemini/gemini-api-dev](https://github.com/google-gemini/gemi
 #### Skills by Hugging Face
 Official skills for ML workflows.
 - [huggingface/hf-cli](https://github.com/huggingface/skills/tree/main/skills/hf-cli) - HF CLI tool for Hub operations
-- [huggingface/hugging-face-datasets](https://github.com/huggingface/skills/tree/main/skills/huggingface-datasets) - Create and manage datasets with SQL querying
+- [huggingface/hugging-face-sets](https://github.com/huggingface/skills/tree/main/skills/huggingface-datasets) - Create and manage datasets with SQL querying
 - [huggingface/hugging-face-model-trainer](https://github.com/huggingface/skills) - Train models with TRL: SFT, DPO, GRPO
 - [huggingface/transformers.js](https://github.com/huggingface/skills/tree/main/skills/transformers-js) - Run ML models in the browser with Transformers.js
 
@@ -521,6 +521,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [rhiever/evident-charts](https://github.com/rhiever/evident-charts/tree/main/skills/evident-charts) - Makes and critiques charts and checks the rendered image for errors
 - [antvis/ava](https://github.com/antvis/AVA/tree/ai/skills/ava) - Query files and databases, reuse business definitions, and generate interactive charts
 - [muend/geoai-skills](https://github.com/muend/geoai-skills) - 18 geospatial AI skills: CRS, leakage and validity checks before claims
+- [jaakla/openmapstack-skills](https://jaakla.github.io/openmapstack-skills/) - Opinionated set of pro skills for well-defined geospatial analysis, open source tools and open data. 
 </details>
 
 <details>
