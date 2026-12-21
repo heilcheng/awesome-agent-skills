@@ -822,6 +822,8 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 ---
 
 - [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) - Social media marketing skills for 7 platforms: corpus-validated hooks, humanizer, audience insights
+- **[zeroH Deterministic Guardrail](https://github.com/khurramcr7/zeroH-MCP/tree/main/skills/onexi-zeroh-mcp)** - Exact rational math/claim interceptor, tamper-evident SHA-256 step ledger, and 8-Gate Python AST security auditor for Claude, Antigravity, Cursor, Codex, and Copilot.
+
 
 ## Skill Quality Standards
 
