@@ -702,6 +702,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [JayPokale/Chisle](https://github.com/JayPokale/Chisle/tree/main/skills/chisle) - Cuts agent tokens: terse answers, lean code, trimmed tool output; benchmarked
 - [vshulcz/deja-vu](https://github.com/vshulcz/deja-vu) - Cross-agent memory skills (deja-history, deja-search, deja-reflect) across 43 coding agents
 - [Qiuner/birdview](https://github.com/Qiuner/birdview) - Map architecture and constraints to source evidence, review planned changes, and record checks.
+- [jaychouya/Session2Skill](https://github.com/jaychouya/Session2Skill) - Zero-dependency procedural memory engine (CLI + 6-tool stdio MCP) that distills Claude Code and Cursor (`state.vscdb`) debugging sessions into deduplicated, secret-redacted `SKILL.md` playbooks with a CI prompt-injection gate
 </details>
 
 <details>
