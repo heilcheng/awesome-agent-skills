@@ -1099,6 +1099,7 @@ if __name__ == "__main__":
 - [MCP Official Documentation](https://modelcontextprotocol.io/) — The open standard
 - [Build your first MCP Server](https://modelcontextprotocol.io/docs/first-server) — Python/TypeScript guide
 - [MCP Server Examples](https://github.com/modelcontextprotocol/servers) — Official server implementations
+- [Best MCP Servers](https://bestmcpservers.ai) — Directory of MCP servers with per-client install configs ([GitHub](https://github.com/Partridge12/best-mcp-servers))
 
 ---
 
