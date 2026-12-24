@@ -257,6 +257,8 @@ Official skills for ML workflows.
 
 #### Skill by ClickHouse
 - [clickhouse/clickhouse-best-practices](https://github.com/ClickHouse/agent-skills/tree/main/skills/clickhouse-best-practices) - Best practices for working with ClickHouse
+- [clickhouse/loom-memory](https://github.com/ClickHouse/loom/tree/main/skills/loom-memory) - Persistent coding-agent memory linked to indexed code symbols with automatic staleness flagging
+- [clickhouse/loom-code](https://github.com/ClickHouse/loom/tree/main/skills/loom-code) - Route-then-read code intelligence (definitions, callers, change impact) via ClickHouse Loom
 
 #### Skills by Supabase
 - [supabase/postgres-best-practices](https://github.com/supabase/agent-skills/tree/main/skills/supabase-postgres-best-practices) - PostgreSQL best practices for Supabase
@@ -333,10 +335,6 @@ Install from [Simon-He95/markstream-vue](https://github.com/Simon-He95/markstrea
 
 #### Skills by Ivy
 - [Ivy Tendril](https://github.com/Ivy-Interactive/Ivy-Tendril) - Open-source agentic software factory with an amazing UI that handles parallel Git worktrees for you, complete with programmatic verifications and fast review loops.
-
-#### Skills by ClickHouse
-- [clickhouse/loom-memory](https://github.com/ClickHouse/loom/tree/main/skills/loom-memory) - Persistent coding-agent memory linked to indexed code symbols with automatic staleness flagging
-- [clickhouse/loom-code](https://github.com/ClickHouse/loom/tree/main/skills/loom-code) - Route-then-read code intelligence (definitions, callers, change impact) via ClickHouse Loom
 
 ### Google Ecosystem
 
