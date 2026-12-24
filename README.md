@@ -769,6 +769,8 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [Echolonius/safe-agent-commerce](https://github.com/Echolonius/the-penniless-agent/tree/main/skills/safe-agent-commerce) - Safety rules for agents that earn or spend money: check payment proof before doing any work
 - [goul4rt/lgpd-skills](https://github.com/goul4rt/lgpd-skills) - Audit and implement LGPD (Brazil data protection) and ECA Digital compliance in code
 - [sandhiveio/How-Could-I-Be-Hacked](https://github.com/sandhiveio/How-Could-I-Be-Hacked) - Local PR security checks adapted from real open-source reviews
+- [KrypteraGP/kryptera-preflight-guard](https://github.com/KrypteraGP/agent-skills/tree/main/skills/kryptera-preflight-guard) - Deterministic pre-execution guardrail and 3x anti-loop breaker for AI agents with optional sub-2ms post-quantum receipts (`ML-DSA-65 + Ed25519`)
+- [KrypteraGP/ethalys-payment-guard](https://github.com/KrypteraGP/agent-skills/tree/main/skills/ethalys-payment-guard) - Deterministic pre-spend and outbound guardrail enforcing budget limits, `operation_id` idempotency, and optional post-quantum receipts
 </details>
 
 <details>
