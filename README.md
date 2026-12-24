@@ -844,7 +844,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [ParetoSecurity/passlet](https://github.com/ParetoSecurity/passlet/tree/main/plugins/passlet-dev/skills/passlet) - Runs git and gh with short-lived GitHub tokens for approved repos, each grant approved by Touch ID
 - [modulate-ai/velma-skills](https://github.com/modulate-ai/velma-skills) - Agent skills for Velma voice AI: deepfake and AI music detection, PII redaction and transcription
 - [ivan-magda/swift-security-skill](https://github.com/ivan-magda/swift-security-skill) - Keychain, biometric auth, CryptoKit and Secure Enclave guidance for Apple platform code
-- [Nano-Empire-Ai/agent-skills](https://github.com/Nano-Empire-Ai/agent-skills) - Non-custodial verification skills for North American product recall screening (54,000+ CPSC/FDA/Health Canada records), Ed25519 deliverable verification gates, and federal RFP compliance shredding (MCP + A2A + x402)
+- [Nano-Empire-Ai/agent-skills](https://github.com/Nano-Empire-Ai/agent-skills) - Deterministic verification, recall screening, and x402 payment tools for AI agents.
 </details>
 
 <details>
