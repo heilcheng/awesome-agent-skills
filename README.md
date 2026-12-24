@@ -464,6 +464,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 
 #### Skills by Trail of Bits
 - [trailofbits/audit-context-building](https://github.com/trailofbits/skills/tree/main/plugins/audit-context-building/skills/audit-context-building) - Deep architectural context via granular code analysis
+- **[ai-agent-data-tools-mcp](https://github.com/chenzhiwei951/ai-agent-data-tools-mcp)** - Open-standard `SKILL.md` & Official MCP Registry 5-in-1 data intelligence suite for B2B domain/tech-stack enrichment, Hacker News hiring leads, GitHub maintainer discovery, sitemap/RSS changelog tracking, and PyPI/npm/Crates benchmarking.
 - [trailofbits/building-secure-contracts](https://github.com/trailofbits/skills) - Smart contract security toolkit for 6 blockchains
 - [trailofbits/modern-python](https://github.com/trailofbits/skills/tree/main/plugins/modern-python/skills/modern-python) - Modern Python tooling with uv, ruff, and pytest
 - [trailofbits/static-analysis](https://github.com/trailofbits/skills) - Static analysis toolkit with CodeQL and Semgrep
