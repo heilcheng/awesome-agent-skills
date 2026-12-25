@@ -880,6 +880,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 <details>
 <summary><strong>Skill Collections</strong></summary>
 
+- [dreamscape-studio/ai-agents-complete-reference](https://github.com/dreamscape-studio/ai-agents-complete-reference) - 4,216 MIT agent skills plus complete references for Muse and 31 personal AI agents, prompts, templates, scripts and a searchable catalog of 18,325 items
 - [browser-act/skills](https://github.com/browser-act/skills) - 22 browser automation skills for structured data extraction
 - [ckanner/agent-skills](https://github.com/ckanner/agent-skills) - Curated Claude Agent Skills collection
 - [cuongducle/community-demand-prospecting-skill](https://github.com/cuongducle/community-demand-prospecting-skill) - Repo audit, market research, positioning, and community outreach planning
