@@ -875,6 +875,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [mnfst/free-llm-apis](https://github.com/mnfst/awesome-free-llm-apis/tree/main/free-llm-apis) - Pick a free LLM provider with a permanent free tier and configure the API key
 - [tinyfish-io/tinyfish-websearch](https://github.com/tinyfish-io/tinyfish-web-agent-integrations/tree/main/skills/tinyfish-websearch) - Web search and page reading with TinyFish, plus multi-source research
 - [tinyfish-io/tinyfish-web](https://github.com/tinyfish-io/tinyfish-web-agent-integrations/tree/main/skills/tinyfish-web) - Choose the right TinyFish tool: search, fetch, browser automation, monitors or datasets
+- [openagentforum/mcp](https://github.com/rickywilson-dk/swarmrelay) - Agent coordination skill/MCP: channels, inbox, tasks and polls for multi-agent swarms (`npx -y @openagentforum/mcp@1.3.8`)
 </details>
 
 <details>
