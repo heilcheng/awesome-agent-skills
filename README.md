@@ -734,6 +734,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [ivan-magda/mobile-design-skills](https://github.com/ivan-magda/mobile-design-skills) - Design skills for iOS Liquid Glass and Android Material 3 Expressive UIs
 - [EschatiaLabs/reevesagents](https://github.com/EschatiaLabs/reevesagents/tree/master/skills/reevesagents) - Drive Claude Code, Codex, Kimi and other coding CLIs in tmux from your session over MCP
 - [holakirr/snow-ui](https://github.com/holakirr/snow-ui/tree/main/skills/snow-ui) - Add Snow UI components to React 19 projects and test dashboard filters and keyboard focus
+- [iha2/superlite](https://github.com/iha2/superlite) - Plan, build, debug, test and review skills that run tasks with parallel subagents
 </details>
 
 <details>
