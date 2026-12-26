@@ -355,6 +355,7 @@ Install from [Simon-He95/markstream-vue](https://github.com/Simon-He95/markstrea
 ### Business, Productivity & Marketing
 
 #### Skills by Stripe
+- [ChargebackDesk Stripe Dispute Skills](https://github.com/dheerajitbhu/chargebackdesk-plugin) - 3 Agent Skills (`check-disputes`, `gather-dispute-evidence`, `respond-to-dispute`) and hosted remote MCP server (`https://app.thechargebackdesk.com/mcp`) for Stripe chargebacks and disputes.
 - [stripe/stripe-best-practices](https://github.com/stripe/ai/tree/main/skills/stripe-best-practices) - Best practices for building Stripe integrations
 - [stripe/upgrade-stripe](https://github.com/stripe/ai/tree/main/skills/upgrade-stripe) - Upgrade Stripe SDK and API versions
 
