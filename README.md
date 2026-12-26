@@ -250,6 +250,9 @@ Official skills for ML workflows.
 - [hashicorp/terraform-style-guide](https://github.com/hashicorp/agent-skills/tree/main/plugins/terraform/skills/terraform-style-guide) - Generate Terraform HCL code following HashiCorp's official style conventions
 - [hashicorp/terraform-stacks](https://github.com/hashicorp/agent-skills/tree/main/plugins/terraform/skills/terraform-stacks) - Manage infrastructure across multiple environments, regions, and cloud accounts
 
+#### Skills by XVer Cloud
+- [xver-cloud/xverctl](https://github.com/xver-cloud/xverctl) - Official Agent Skill (`SKILL.md`), Claude Code plugin, and 79-tool MCP server for XVer Cloud (Thailand Local Cloud, Bangkok BKK-1): Cloud Servers, Cloud PC, Bare Metal, Containers, Managed Databases, S3 Object Storage, and Marketplace apps
+
 #### Skills by Neon
 - [neondatabase/neon-postgres](https://github.com/neondatabase/agent-skills/tree/main/skills/neon-postgres) - Best practices for Neon Serverless Postgres
 - [neondatabase/claimable-postgres](https://github.com/neondatabase/mcp-server-neon/tree/main/.agents/skills/claimable-postgres) - Claimable Postgres database provisioning with Neon
