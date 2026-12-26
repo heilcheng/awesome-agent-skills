@@ -515,6 +515,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 
 - [qdrant/skills](https://github.com/qdrant/skills) - Agent skills for Qdrant vector search, scaling, and performance
 </details>
+- [yurzashchitasvo-skill](https://github.com/yurzashchitasvo/yurzashchitasvo-skill) - Structured, source-cited legal reference skill on Russian military and veterans' social-protection law (medical boards, compensation, pensions, housing, benefits; Apache-2.0).
 
 <details>
 <summary><strong>Data & Analytics</strong></summary>
