@@ -769,6 +769,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [zhuyansen/daily-alpha-scanner](https://github.com/zhuyansen/daily-alpha-scanner) - Daily on-chain research with OKX OnchainOS: hot tokens, smart money, meme launches, token risk
 - [0xArchiveIO/backtest](https://github.com/0xArchiveIO/0xarchive-quant/tree/main/skills/backtest) - Test Hyperliquid trading strategies with backtests and out-of-sample checks
 - [komako-workshop/digital-oracle](https://github.com/komako-workshop/digital-oracle) - Compare Polymarket and Kalshi odds with credit spreads and interest rates
+- [KCNyu/clawock](https://github.com/KCNyu/clawock) - HK and US stock analysis, portfolio risk gates, and code-graded decision workflows for AI agents
 </details>
 
 <details>
