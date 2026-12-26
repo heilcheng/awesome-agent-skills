@@ -915,6 +915,12 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 
 - [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) - Social media marketing skills for 7 platforms: corpus-validated hooks, humanizer, audience insights
 
+<details>
+<summary><strong>SEO & Web Auditing</strong></summary>
+
+- [Olexan-art/gllmolfar-cli-skill](https://github.com/Olexan-art/gllmolfar-cli-skill) - Free Agent Skill for the open-source GLLmolfar terminal SEO crawler (errors, smart scan, internal PageRank, local-embedding topics & twins as JSON)
+</details>
+
 ## Skill Quality Standards
 
 When evaluating or contributing skills, look for:
