@@ -563,6 +563,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [ParthJadhav/app-store-screenshots](https://github.com/ParthJadhav/app-store-screenshots/tree/main/skills/app-store-screenshots) - Create a local editor for localized App Store and Google Play screenshots
 - [ParthJadhav/ios-marketing-capture](https://github.com/ParthJadhav/ios-marketing-capture) - Automate SwiftUI screenshot capture across languages and devices in the iOS Simulator
 - [nospicyplease/amazon-ppc-advanced-skills](https://github.com/nospicyplease/amazon-ppc-advanced-skills) - Amazon Ads PPC skills: diagnose drops, find growth, plan search-term harvesting
+- [Olexan-art/gllmolfar-cli-skill](https://github.com/Olexan-art/gllmolfar-cli-skill) - Open-source terminal SEO crawler skill (errors, PageRank, smart scan, local embeddings)
 </details>
 
 <details>
@@ -914,12 +915,6 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 ---
 
 - [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) - Social media marketing skills for 7 platforms: corpus-validated hooks, humanizer, audience insights
-
-<details>
-<summary><strong>SEO & Web Auditing</strong></summary>
-
-- [Olexan-art/gllmolfar-cli-skill](https://github.com/Olexan-art/gllmolfar-cli-skill) - Free Agent Skill for the open-source GLLmolfar terminal SEO crawler (errors, smart scan, internal PageRank, local-embedding topics & twins as JSON)
-</details>
 
 ## Skill Quality Standards
 
