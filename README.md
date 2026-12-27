@@ -810,6 +810,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [magichourhq/skills](https://github.com/magichourhq/skills) - MIT-licensed AI video, image, lip sync and audio generation skills for coding agents (API key)
 - [flatlogic/cadground](https://github.com/flatlogic/cadground/tree/master/.agents/skills/cadground) - Inspect and measure real-world 3D scans and reconstruct editable CAD with a virtual drone.
 - [37degree-studio/linejig](https://github.com/37degree-studio/linejig) - Draws interactive 3D line illustrations in three.js: one object, one part that answers the pointer
+- [flatkey-ai/flatkey-media](https://github.com/flatkey-ai/flatkey-cli/tree/main/skills/flatkey-media) - Plan, price, make and check AI images and short videos with the Flatkey CLI (paid API key)
 </details>
 
 <details>
