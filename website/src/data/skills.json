@@ -1421,6 +1421,20 @@
   "group": "Data & Analytics"
  },
  {
+  "name": "KINGSTON-115/pid-tuning",
+  "url": "https://github.com/KINGSTON-115/llm-pid-tuner/tree/dev/skills/pid-tuning",
+  "description": "Compare PID response logs and check proposed gains against step limits",
+  "tab": "community",
+  "group": "Data & Analytics"
+ },
+ {
+  "name": "Dsadd4/AgentFigureGallery",
+  "url": "https://github.com/Dsadd4/AgentFigureGallery/tree/main/skills/agent-figure-gallery",
+  "description": "Visual taste memory, 16k+ scientific figure references, and post-render plot inspection",
+  "tab": "community",
+  "group": "Data & Analytics"
+ },
+ {
   "name": "backblaze-labs/claude-skill-b2-cloud-storage",
   "url": "https://github.com/backblaze-labs/claude-skill-b2-cloud-storage",
   "description": "Manage Backblaze B2 storage: list, audit, cleanup, security, lifecycle",
@@ -1438,6 +1452,13 @@
   "name": "shepsci/kaggle-skill",
   "url": "https://github.com/shepsci/kaggle-skill",
   "description": "Complete Kaggle integration — competition reports, dataset downloads, submissions",
+  "tab": "community",
+  "group": "Cloud Storage"
+ },
+ {
+  "name": "mem9-ai/drive9",
+  "url": "https://github.com/mem9-ai/drive9/tree/main/skills/drive9",
+  "description": "Persistent cloud filesystem for AI agents with FUSE multi-mount, LayerFS branches, and stdio MCP",
   "tab": "community",
   "group": "Cloud Storage"
  },
@@ -1613,6 +1634,13 @@
   "name": "nospicyplease/amazon-ppc-advanced-skills",
   "url": "https://github.com/nospicyplease/amazon-ppc-advanced-skills",
   "description": "Amazon Ads PPC skills: diagnose drops, find growth, plan search-term harvesting",
+  "tab": "community",
+  "group": "Marketing"
+ },
+ {
+  "name": "hyperfx-ai/marketing-skills",
+  "url": "https://github.com/hyperfx-ai/marketing-skills",
+  "description": "Create, launch and optimize ads across 10+ ad platforms with AI agents via MCP, CLI and API",
   "tab": "community",
   "group": "Marketing"
  },
@@ -1858,6 +1886,34 @@
   "name": "huytieu/COG-second-brain",
   "url": "https://github.com/huytieu/COG-second-brain",
   "description": "Self-evolving Obsidian second brain: 49 skills, 10 agents, people CRM, verification loop",
+  "tab": "community",
+  "group": "Productivity and Collaboration"
+ },
+ {
+  "name": "atukunare/Ywiky",
+  "url": "https://github.com/atukunare/Ywiky",
+  "description": "Turn chat-pasted text and links into a verified, translated, searchable wiki knowledge base",
+  "tab": "community",
+  "group": "Productivity and Collaboration"
+ },
+ {
+  "name": "nishkarsh-shah/prompt-master",
+  "url": "https://github.com/nishkarsh-shah/prompt-master",
+  "description": "Prompt improver for Claude and ChatGPT that suggests a model and effort level",
+  "tab": "community",
+  "group": "Productivity and Collaboration"
+ },
+ {
+  "name": "arpitpatel25/read-documents",
+  "url": "https://github.com/arpitpatel25/ReadAnyDoc/tree/main/plugins/readanydoc-skills/skills/read-documents",
+  "description": "Read PDFs, scans and Office files into Markdown or cited JSON, using your own model key",
+  "tab": "community",
+  "group": "Productivity and Collaboration"
+ },
+ {
+  "name": "likamrat/html-slides-editorial",
+  "url": "https://github.com/likamrat/skills/tree/main/skills/presentations/html-slides-editorial",
+  "description": "Turn notes into offline HTML slides with charts, architecture diagrams and a phone reading view",
   "tab": "community",
   "group": "Productivity and Collaboration"
  },
@@ -2709,6 +2765,55 @@
   "group": "Development and Testing"
  },
  {
+  "name": "pnetcloud/plex",
+  "url": "https://github.com/pnetcloud/plex-ai/tree/portable/skills/plex",
+  "description": "Coordinates specialist coding agents with per-role model profiles.",
+  "tab": "community",
+  "group": "Development and Testing"
+ },
+ {
+  "name": "staystrongluo-eng/lceda-layout-skill",
+  "url": "https://github.com/staystrongluo-eng/lceda-layout-skill",
+  "description": "Rule-driven EasyEDA Pro PCB layout, auditing and DRC verification.",
+  "tab": "community",
+  "group": "Development and Testing"
+ },
+ {
+  "name": "bunind/gtc-tokens",
+  "url": "https://github.com/bunind/gtc-tokens/tree/main/skill",
+  "description": "Audit, create, sync and import Global/Theme/Component design tokens",
+  "tab": "community",
+  "group": "Development and Testing"
+ },
+ {
+  "name": "vishalhabib99/mcp-doctor",
+  "url": "https://github.com/vishalhabib99/mcp-doctor/tree/main/plugin/skills/mcp-doctor",
+  "description": "Lint and fix MCP server source: tool descriptions, parameters, errors, security",
+  "tab": "community",
+  "group": "Development and Testing"
+ },
+ {
+  "name": "kodaforge/fable5-mode",
+  "url": "https://github.com/kodaforge/fable5-mode",
+  "description": "Claude Code skill and guard hooks for plan gates, self-verification, and sub-agent routing",
+  "tab": "community",
+  "group": "Development and Testing"
+ },
+ {
+  "name": "YuqingNicole/variant-design-skill",
+  "url": "https://github.com/YuqingNicole/variant-design-skill",
+  "description": "Turns one brief into three comparable UI directions (A/B/C), with snapshot undo and UX review",
+  "tab": "community",
+  "group": "Development and Testing"
+ },
+ {
+  "name": "ops0-ai/oxid",
+  "url": "https://github.com/ops0-ai/oxid/tree/main/integrations/claude-code/oxid",
+  "description": "Run Terraform and OpenTofu with per-resource locks, stale-plan checks and run history",
+  "tab": "community",
+  "group": "Development and Testing"
+ },
+ {
   "name": "DrDroidLab/setup-open-index",
   "url": "https://github.com/DrDroidLab/open-index/blob/main/skills/setup-open-index/SKILL.md",
   "description": "Set up structured context graphs with hybrid search and read/write MCP access",
@@ -2821,6 +2926,20 @@
   "group": "Context Engineering"
  },
  {
+  "name": "shifulegend/claude-ready",
+  "url": "https://github.com/shifulegend/claude-ready",
+  "description": "Audit a repo and scaffold lean CLAUDE.md, scoped rules, and Claude Code settings",
+  "tab": "community",
+  "group": "Context Engineering"
+ },
+ {
+  "name": "writeitai/remember",
+  "url": "https://github.com/writeitai/remember-stack/tree/main/skills/remember",
+  "description": "RememberStack is Apache-2.0 open-source memory infrastructure for AI agents.",
+  "tab": "community",
+  "group": "Context Engineering"
+ },
+ {
   "name": "coinpaprika/coinpaprika-api",
   "url": "https://github.com/coinpaprika/skills/tree/main/coinpaprika-api",
   "description": "Crypto market data for 12,000+ coins and 350+ exchanges",
@@ -2894,6 +3013,13 @@
   "name": "DeanChensj/jiangshan-atlas",
   "url": "https://github.com/DeanChensj/jiangshan-map/tree/main/skills/jiangshan-atlas",
   "description": "Locate Chinese historical events, classical poems, ancient places, and figure trajectories",
+  "tab": "community",
+  "group": "Education and Teaching"
+ },
+ {
+  "name": "lynote-ai/ai-tutor",
+  "url": "https://github.com/lynote-ai/ai-study-agent/tree/main/skills/ai-tutor",
+  "description": "Plan source-grounded study sessions with table-driven action permissions",
   "tab": "community",
   "group": "Education and Teaching"
  },
@@ -3101,6 +3227,27 @@
   "group": "Creative and Media"
  },
  {
+  "name": "kiselas/every-frame-is-code",
+  "url": "https://github.com/kiselas/every-frame-is-code",
+  "description": "Films, explainers and vertical shorts drawn in code and rendered to MP4",
+  "tab": "community",
+  "group": "Creative and Media"
+ },
+ {
+  "name": "Viprasol-Tech/claude-video-editing-skills",
+  "url": "https://github.com/Viprasol-Tech/claude-video-editing-skills",
+  "description": "Cut, caption, grade and deliver reels, vlogs and podcasts locally with FFmpeg and Whisper",
+  "tab": "community",
+  "group": "Creative and Media"
+ },
+ {
+  "name": "Will-hxw/drawio-diagram-builder",
+  "url": "https://github.com/Will-hxw/drawio-diagram-builder/tree/main/skills/drawio-diagram-builder",
+  "description": "Author editable draw.io scientific figures with offline 3x PNG, LaTeX PDF, and SVG export",
+  "tab": "community",
+  "group": "Creative and Media"
+ },
+ {
   "name": "danjdewhurst/story-skills",
   "url": "https://github.com/danjdewhurst/story-skills",
   "description": "16 skills for planning, tracking, and drafting fiction in markdown (worldbuilding, characters, plot, scenes, chapters, revision, continuity), plus a CLI that checks continuity",
@@ -3132,6 +3279,20 @@
   "name": "foreverse-app/character-card-skills",
   "url": "https://github.com/foreverse-app/character-card-skills",
   "description": "Roleplay character card authoring skills (EN/ZH), style-anchor fusion, and AI-flavor detectors",
+  "tab": "community",
+  "group": "Writing & Storytelling"
+ },
+ {
+  "name": "ilyautov/humanizer-ru",
+  "url": "https://github.com/ilyautov/humanizer-ru/tree/main/skills/humanizer-ru",
+  "description": "Edit Russian drafts and flag changes to dates, numbers and names between revisions",
+  "tab": "community",
+  "group": "Writing & Storytelling"
+ },
+ {
+  "name": "Aboudjem/humanizer-skill",
+  "url": "https://github.com/Aboudjem/humanizer-skill",
+  "description": "Finds 55 AI-sounding writing habits, rewrites in one of five voices, optional 0-100 score",
   "tab": "community",
   "group": "Writing & Storytelling"
  },
@@ -3230,6 +3391,20 @@
   "name": "ivan-magda/swift-security-skill",
   "url": "https://github.com/ivan-magda/swift-security-skill",
   "description": "Keychain, biometric auth, CryptoKit and Secure Enclave guidance for Apple platform code",
+  "tab": "community",
+  "group": "Security"
+ },
+ {
+  "name": "mountain-beaver/vps-forge",
+  "url": "https://github.com/mountain-beaver/vps-forge/tree/main/skills/vps-forge",
+  "description": "Set up, harden and audit Debian/Ubuntu servers, with timed rollback of SSH changes",
+  "tab": "community",
+  "group": "Security"
+ },
+ {
+  "name": "hermes-labs-ai/little-canary",
+  "url": "https://github.com/hermes-labs-ai/little-canary/tree/main/skills/little-canary",
+  "description": "Replay recorded model responses offline to check prompt injection screening decisions",
   "tab": "community",
   "group": "Security"
  },
@@ -3412,6 +3587,20 @@
   "name": "tinyfish-io/tinyfish-web",
   "url": "https://github.com/tinyfish-io/tinyfish-web-agent-integrations/tree/main/skills/tinyfish-web",
   "description": "Choose the right TinyFish tool: search, fetch, browser automation, monitors or datasets",
+  "tab": "community",
+  "group": "Integration and Automation"
+ },
+ {
+  "name": "Atomic-Mail/atomicmail",
+  "url": "https://github.com/Atomic-Mail/atomic-mail-agentic/tree/main/integrations/skill/atomicmail",
+  "description": "Create an email inbox for an agent, read and send messages, and schedule meetings",
+  "tab": "community",
+  "group": "Integration and Automation"
+ },
+ {
+  "name": "mikrotik-mcp/mikrotik-mcp",
+  "url": "https://github.com/mikrotik-mcp/mikrotik-mcp/tree/master/plugins/mikrotik-mcp/skills/mikrotik-mcp",
+  "description": "Select a MikroTik router, inspect its state and verify changes with the bundled MCP server",
   "tab": "community",
   "group": "Integration and Automation"
  },
@@ -3608,6 +3797,13 @@
   "name": "faizkhairi/claude-code-blueprint",
   "url": "https://github.com/faizkhairi/claude-code-blueprint",
   "description": "Claude Code skills for review, testing, deploys and session memory, with the hooks they use",
+  "tab": "community",
+  "group": "Skill Collections"
+ },
+ {
+  "name": "wondelai/skills",
+  "url": "https://github.com/wondelai/skills",
+  "description": "Wondel.ai Skills: 67 skills applying business, design and engineering books",
   "tab": "community",
   "group": "Skill Collections"
  },
