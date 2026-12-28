@@ -514,6 +514,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 <summary><strong>Vector Databases</strong></summary>
 
 - [qdrant/skills](https://github.com/qdrant/skills) - Agent skills for Qdrant vector search, scaling, and performance
+- [kabishou11/dify-skills](https://github.com/kabishou11/dify-skills) - 15 runbook skills for operating self-hosted Dify: login/CSRF/PATs, plugins incl. offline installs, canvas DSL, triggers, knowledge bases, compose/.env/nginx tuning, troubleshooting matrix, and the 1.17.1→1.21.0 upgrade ladder
 </details>
 
 <details>
