@@ -528,6 +528,9 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [KINGSTON-115/pid-tuning](https://github.com/KINGSTON-115/llm-pid-tuner/tree/dev/skills/pid-tuning) - Compare PID response logs and check proposed gains against step limits
 - [Dsadd4/AgentFigureGallery](https://github.com/Dsadd4/AgentFigureGallery/tree/main/skills/agent-figure-gallery) - Visual taste memory, 16k+ scientific figure references, and post-render plot inspection
 </details>
+- [anxkhn/mermaid-excalidraw-skill](https://github.com/anxkhn/mermaid-excalidraw-skill) - Turn Mermaid diagrams in Markdown blogs and documentation into hand-drawn Excalidraw PNG or SVG images
+- [anxkhn/seo-geo-launch](https://github.com/anxkhn/seo-geo-launch) - Technical SEO, GEO/AEO, Cloudflare agent discovery (`llms.txt`, Markdown negotiation), and Google/Bing/IndexNow/Brave crawler registration
+- [anxkhn/hashnode-skills](https://github.com/anxkhn/hashnode-skills) - Write, SEO/AEO-optimize, publish, and maintain developer blogs on Hashnode
 
 <details>
 <summary><strong>Cloud Storage</strong></summary>
