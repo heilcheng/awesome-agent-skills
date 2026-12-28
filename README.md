@@ -361,6 +361,9 @@ Install from [Simon-He95/markstream-vue](https://github.com/Simon-He95/markstrea
 #### Skills by Courier
 - [trycourier/courier-skills](https://github.com/trycourier/courier-skills) - Multi-channel notifications via email, SMS, push, and chat
 
+#### Skills by A1 Lane
+- [a1lane/a1lane-mcp](https://github.com/a1lane/a1lane-mcp/tree/main/skills) - Official social publishing workflow skills (`draft-and-approve-posts`, `schedule-posts-and-content-calendar`, `cross-post-videos`, `check-if-posts-went-live`, `client-approval-for-agencies`, `connect-social-accounts`, `post-analytics-and-failed-posts`) for 12 platforms, plus 6 community connectors, paired with A1 Lane's hosted MCP server ([docs](https://a1lane.ai/mcp)).
+
 #### Skills by Typefully
 - [typefully/typefully](https://github.com/typefully/agent-skills/tree/main/skills/typefully) - Create, schedule, and publish social media content
 
