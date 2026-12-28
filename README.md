@@ -772,6 +772,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [cocoindex-io/ccc](https://github.com/cocoindex-io/cocoindex-code/tree/main/skills/ccc) - AST-based semantic code search over a local repo for coding agents: CLI, skill and MCP server
 - [shifulegend/claude-ready](https://github.com/shifulegend/claude-ready) - Audit a repo and scaffold lean CLAUDE.md, scoped rules, and Claude Code settings
 - [writeitai/remember](https://github.com/writeitai/remember-stack/tree/main/skills/remember) - RememberStack is Apache-2.0 open-source memory infrastructure for AI agents.
+- [c0ntrix/soft-landing](https://github.com/c0ntrix/soft-landing/tree/main/skills/soft-landing) - Save progress and review uncertain actions before resuming interrupted coding tasks
 </details>
 
 <details>
