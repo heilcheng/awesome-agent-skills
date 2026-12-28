@@ -1113,6 +1113,7 @@ if __name__ == "__main__":
 
 ### Agent Skills Specification
 - [agentskills/agentskills](https://github.com/agentskills/agentskills) — The open `SKILL.md` format specification and reference docs
+- [Alook SKILL.md Generator](https://alook.ai/tools/skill-md-generator) — Free, browser-local `SKILL.md` builder and frontmatter linter for Claude Code, Codex, and OpenCode skills (no login, zero uploads)
 
 ### Claude and Anthropic
 - [Using skills in Claude](https://support.claude.com/en/articles/12512180-using-skills-in-claude) — Official quick start guide
