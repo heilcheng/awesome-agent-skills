@@ -527,6 +527,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [bklit/bklit-ui](https://github.com/bklit/bklit-ui/tree/main/skills) - Install, theme and migrate animated React and React Native charts from the @bklit registry
 - [KINGSTON-115/pid-tuning](https://github.com/KINGSTON-115/llm-pid-tuner/tree/dev/skills/pid-tuning) - Compare PID response logs and check proposed gains against step limits
 - [Dsadd4/AgentFigureGallery](https://github.com/Dsadd4/AgentFigureGallery/tree/main/skills/agent-figure-gallery) - Visual taste memory, 16k+ scientific figure references, and post-render plot inspection
+- [suhuaiyyyy/hk-property-search](https://github.com/suhuaiyyyy/hk-property-search) - Live Hong Kong real estate search (360+ official new launches & 100k+ residential resale/rental listings) via free text-only API with school net, MTR, and residential-only filtering
 </details>
 
 <details>
