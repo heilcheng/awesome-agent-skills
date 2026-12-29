@@ -527,6 +527,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [bklit/bklit-ui](https://github.com/bklit/bklit-ui/tree/main/skills) - Install, theme and migrate animated React and React Native charts from the @bklit registry
 - [KINGSTON-115/pid-tuning](https://github.com/KINGSTON-115/llm-pid-tuner/tree/dev/skills/pid-tuning) - Compare PID response logs and check proposed gains against step limits
 - [Dsadd4/AgentFigureGallery](https://github.com/Dsadd4/AgentFigureGallery/tree/main/skills/agent-figure-gallery) - Visual taste memory, 16k+ scientific figure references, and post-render plot inspection
+- [jaakla/openmapstack-skills](https://jaakla.github.io/openmapstack-skills/) - Opinionated set of pro skills for well-defined geospatial analysis, open source tools and open data.
 </details>
 
 <details>
