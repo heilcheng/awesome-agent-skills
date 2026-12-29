@@ -939,6 +939,12 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [wondelai/skills](https://github.com/wondelai/skills) - Wondel.ai Skills: 67 skills applying business, design and engineering books
 </details>
 
+<details>
+<summary><strong>Finance and Trading</strong></summary>
+
+- [Autonomous-Asset-Management-Agents/autonomous_](https://github.com/Autonomous-Asset-Management-Agents/autonomous_/tree/main/packages/autonomous-audit) - Tamper-evident SHA-256 hash-chain audit log + HTML report for AI trading-agent decisions; read-only, offline, Apache-2.0, Python stdlib only
+</details>
+
 ---
 
 - [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) - Social media marketing skills for 7 platforms: corpus-validated hooks, humanizer, audience insights
