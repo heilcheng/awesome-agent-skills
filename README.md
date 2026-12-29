@@ -513,6 +513,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 <details>
 <summary><strong>Vector Databases</strong></summary>
 
+- [a01094283456-coder/maharat-arabic-agent-skills](https://github.com/a01094283456-coder/maharat-arabic-agent-skills) - 13 Arabic and Egyptian-dialect skills (dialect grammar/vocabulary, RTL documents, Arabic RAG, WhatsApp flows, Egyptian receipts, curriculum, handwriting grading, elderly voice) plus a dependency-free MCP server with 14 Arabic text tools.
 - [qdrant/skills](https://github.com/qdrant/skills) - Agent skills for Qdrant vector search, scaling, and performance
 </details>
 
