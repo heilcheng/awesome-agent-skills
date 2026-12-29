@@ -527,6 +527,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [bklit/bklit-ui](https://github.com/bklit/bklit-ui/tree/main/skills) - Install, theme and migrate animated React and React Native charts from the @bklit registry
 - [KINGSTON-115/pid-tuning](https://github.com/KINGSTON-115/llm-pid-tuner/tree/dev/skills/pid-tuning) - Compare PID response logs and check proposed gains against step limits
 - [Dsadd4/AgentFigureGallery](https://github.com/Dsadd4/AgentFigureGallery/tree/main/skills/agent-figure-gallery) - Visual taste memory, 16k+ scientific figure references, and post-render plot inspection
+- [Stason1985/sql-assistant-spru](https://github.com/Stason1985/sql-assistant-spru/tree/main/skills/sql-assistant) - Read-only SQL assistant that builds a safe SELECT from a schema and explains the plan
 </details>
 
 <details>
@@ -567,6 +568,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [ParthJadhav/ios-marketing-capture](https://github.com/ParthJadhav/ios-marketing-capture) - Automate SwiftUI screenshot capture across languages and devices in the iOS Simulator
 - [nospicyplease/amazon-ppc-advanced-skills](https://github.com/nospicyplease/amazon-ppc-advanced-skills) - Amazon Ads PPC skills: diagnose drops, find growth, plan search-term harvesting
 - [hyperfx-ai/marketing-skills](https://github.com/hyperfx-ai/marketing-skills) - Create, launch and optimize ads across 10+ ad platforms with AI agents via MCP, CLI and API
+- [Stason1985/cold-email-spru](https://github.com/Stason1985/cold-email-spru/tree/main/skills/cold-email) - Cold email outreach copy in Russian: three variants, CTA check, no invented facts
 </details>
 
 <details>
@@ -616,6 +618,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [nishkarsh-shah/prompt-master](https://github.com/nishkarsh-shah/prompt-master) - Prompt improver for Claude and ChatGPT that suggests a model and effort level
 - [arpitpatel25/read-documents](https://github.com/arpitpatel25/ReadAnyDoc/tree/main/plugins/readanydoc-skills/skills/read-documents) - Read PDFs, scans and Office files into Markdown or cited JSON, using your own model key
 - [likamrat/html-slides-editorial](https://github.com/likamrat/skills/tree/main/skills/presentations/html-slides-editorial) - Turn notes into offline HTML slides with charts, architecture diagrams and a phone reading view
+- [Stason1985/meeting-notes](https://github.com/Stason1985/meeting-notes/tree/main/skills/meeting-notes) - Turns a meeting transcript or audio into notes, decisions, tasks with owners and risks
 </details>
 
 <details>
@@ -772,6 +775,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [cocoindex-io/ccc](https://github.com/cocoindex-io/cocoindex-code/tree/main/skills/ccc) - AST-based semantic code search over a local repo for coding agents: CLI, skill and MCP server
 - [shifulegend/claude-ready](https://github.com/shifulegend/claude-ready) - Audit a repo and scaffold lean CLAUDE.md, scoped rules, and Claude Code settings
 - [writeitai/remember](https://github.com/writeitai/remember-stack/tree/main/skills/remember) - RememberStack is Apache-2.0 open-source memory infrastructure for AI agents.
+- [Stason1985/prompt-compressor](https://github.com/Stason1985/prompt-compressor/tree/main/skills/prompt-compressor) - Compresses verbose prompts to save 20-60% of tokens without losing facts
 </details>
 
 <details>
@@ -831,6 +835,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [kiselas/every-frame-is-code](https://github.com/kiselas/every-frame-is-code) - Films, explainers and vertical shorts drawn in code and rendered to MP4
 - [Viprasol-Tech/claude-video-editing-skills](https://github.com/Viprasol-Tech/claude-video-editing-skills) - Cut, caption, grade and deliver reels, vlogs and podcasts locally with FFmpeg and Whisper
 - [Will-hxw/drawio-diagram-builder](https://github.com/Will-hxw/drawio-diagram-builder/tree/main/skills/drawio-diagram-builder) - Author editable draw.io scientific figures with offline 3x PNG, LaTeX PDF, and SVG export
+- [Stason1985/video-studio-spru](https://github.com/Stason1985/video-studio-spru/tree/main/skills/video-studio) - Vertical video studio: brief to spec, 1080x1920 reels with ffmpeg, subtitles and QC
 </details>
 
 <details>
