@@ -463,6 +463,9 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 
 ---
 
+#### Skills by RankInPublic
+- **[rankinpublic-agents](https://github.com/sonnet35/rankinpublic-agents)** — Zero-auth agent skill & Streamable HTTP MCP server (`https://rankinpublic.xyz/api/mcp`) to launch SaaS/AI products and earn a permanent DR 55 dofollow backlink. Install: `npx skills add sonnet35/rankinpublic-agents`.
+
 ### Security & Web Intelligence
 
 #### Skills by Trail of Bits
