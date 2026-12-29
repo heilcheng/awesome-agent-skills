@@ -107,6 +107,10 @@ It is recommended to use the **[SkillsMP Marketplace](https://skillsmp.com)**, w
 
 You can also use **[skills.sh](https://skills.sh)** — Vercel's leaderboard — to intuitively view the most popular Skills repositories and individual Skill usage statistics.
 
+### skills.rest Library
+
+You can also browse **[skills.rest](https://skills.rest)**, an open, searchable directory indexing 757,000+ vetted AI agent skills (`SKILL.md`) across 10 professional domains with one-click `npx`/`pnpm`/`bunx` install commands and a free [agent discovery CLI](https://github.com/WupDev/skills_discovery).
+
 ### npx skills CLI Tool
 
 For specific skills, use the `npx skills` command-line tool to quickly discover, add, and manage skills. For detailed parameters, see [vercel-labs/skills](https://github.com/vercel-labs/skills).
