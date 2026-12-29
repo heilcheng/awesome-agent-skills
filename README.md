@@ -358,6 +358,9 @@ Install from [Simon-He95/markstream-vue](https://github.com/Simon-He95/markstrea
 - [stripe/stripe-best-practices](https://github.com/stripe/ai/tree/main/skills/stripe-best-practices) - Best practices for building Stripe integrations
 - [stripe/upgrade-stripe](https://github.com/stripe/ai/tree/main/skills/upgrade-stripe) - Upgrade Stripe SDK and API versions
 
+#### Skills by IMBA Wallet
+- [IMBAwallet/imba-agent](https://github.com/IMBAwallet/agent-mcp/tree/main/skills/imba-agent) - Official MIT agent skill & MCP server for prepaid virtual Visa/Mastercard cards, 150+ country travel eSIMs, and ~20,000 digital gift cards (`npx skills add IMBAwallet/agent-mcp --skill imba-agent`)
+
 #### Skills by Courier
 - [trycourier/courier-skills](https://github.com/trycourier/courier-skills) - Multi-channel notifications via email, SMS, push, and chat
 
