@@ -942,7 +942,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 ---
 
 - [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) - Social media marketing skills for 7 platforms: corpus-validated hooks, humanizer, audience insights
-- **[chronovm-swarm](https://github.com/apenugon/chronovm/tree/main/skills/chronovm-swarm)** - Run parallel coding-agent swarms, untrusted code execution, 3-way workspace merges, and sub-millisecond Wasm isolates on bare-metal Linux 6.12 KVM microVMs via hosted MCP (`https://chronovm.com/mcp`) or Python/TypeScript SDKs.
+- [apenugon/chronovm](https://github.com/apenugon/chronovm) - Agent skill (`skills/chronovm-swarm/SKILL.md`) and Streamable HTTP MCP server for running parallel coding-agent swarms, 3-way workspace merges, and sub-millisecond Wasm isolates on Linux 6.12 KVM microVMs.
 
 ## Skill Quality Standards
 
