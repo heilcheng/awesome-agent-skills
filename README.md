@@ -750,7 +750,6 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [YuqingNicole/variant-design-skill](https://github.com/YuqingNicole/variant-design-skill) - Turns one brief into three comparable UI directions (A/B/C), with snapshot undo and UX review
 - [ops0-ai/oxid](https://github.com/ops0-ai/oxid/tree/main/integrations/claude-code/oxid) - Run Terraform and OpenTofu with per-resource locks, stale-plan checks and run history
 - [romiluz13/mifal](https://github.com/romiluz13/mifal) - Matt Pocock's skills from idea to retro; build steps close only on evidence
-- [romiluz13/mifal](https://github.com/romiluz13/mifal) - Matt Pocock's skills from idea to retro; build steps close only on evidence
 </details>
 
 <details>
