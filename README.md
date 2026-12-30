@@ -567,6 +567,8 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [ParthJadhav/ios-marketing-capture](https://github.com/ParthJadhav/ios-marketing-capture) - Automate SwiftUI screenshot capture across languages and devices in the iOS Simulator
 - [nospicyplease/amazon-ppc-advanced-skills](https://github.com/nospicyplease/amazon-ppc-advanced-skills) - Amazon Ads PPC skills: diagnose drops, find growth, plan search-term harvesting
 - [hyperfx-ai/marketing-skills](https://github.com/hyperfx-ai/marketing-skills) - Create, launch and optimize ads across 10+ ad platforms with AI agents via MCP, CLI and API
+- [iPythoning/b2b-sdr-agent-template](https://github.com/iPythoning/b2b-sdr-agent-template) - Multi-agent B2B SDR pipeline across WhatsApp, email, and Telegram (205+ stars)
+- [iPythoning/b2b-sdr-hermes-skill](https://github.com/iPythoning/b2b-sdr-hermes-skill) - Autonomous B2B export SDR skill for lead qualification, CRM, and outreach
 </details>
 
 <details>
