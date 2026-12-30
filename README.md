@@ -937,6 +937,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [wedsamuel1230/embedded-engineering-skills](https://github.com/wedsamuel1230/embedded-engineering-skills) - 27 embedded engineering skills: bring-up, power, EMC, OTA, production test
 - [faizkhairi/claude-code-blueprint](https://github.com/faizkhairi/claude-code-blueprint) - Claude Code skills for review, testing, deploys and session memory, with the hooks they use
 - [wondelai/skills](https://github.com/wondelai/skills) - Wondel.ai Skills: 67 skills applying business, design and engineering books
+- [Synter-Media-AI/plugin](https://github.com/Synter-Media-AI/plugin) - 206 MIT-licensed paid media and marketing analytics skills plus 120 read-only MCP tools across 30+ ad platforms (Google Ads, Meta, LinkedIn, Reddit, TikTok, X, Amazon), GA4, Shopify, and CRMs
 </details>
 
 ---
