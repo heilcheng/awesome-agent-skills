@@ -902,6 +902,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [tinyfish-io/tinyfish-web](https://github.com/tinyfish-io/tinyfish-web-agent-integrations/tree/main/skills/tinyfish-web) - Choose the right TinyFish tool: search, fetch, browser automation, monitors or datasets
 - [Atomic-Mail/atomicmail](https://github.com/Atomic-Mail/atomic-mail-agentic/tree/main/integrations/skill/atomicmail) - Create an email inbox for an agent, read and send messages, and schedule meetings
 - [mikrotik-mcp/mikrotik-mcp](https://github.com/mikrotik-mcp/mikrotik-mcp/tree/master/plugins/mikrotik-mcp/skills/mikrotik-mcp) - Select a MikroTik router, inspect its state and verify changes with the bundled MCP server
+- [GenMagic Media Skill & MCP](https://genmagic.co/.well-known/skills/index.json) - Pay-as-you-go AI video (Veo 3.1, Seedance 2.5, Wan 3.0, HappyWan), image (Nano Banana 3, FLUX 3, Seedream 5.5, Recraft V4.1 Vector), music (Lyria 4), and speech via OpenAI-compatible API, MIT MCP server ([genmagic-mcp](https://github.com/yumaheymans/genmagic-mcp)), and keyless MPP/x402
 </details>
 
 <details>
