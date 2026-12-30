@@ -937,6 +937,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [wedsamuel1230/embedded-engineering-skills](https://github.com/wedsamuel1230/embedded-engineering-skills) - 27 embedded engineering skills: bring-up, power, EMC, OTA, production test
 - [faizkhairi/claude-code-blueprint](https://github.com/faizkhairi/claude-code-blueprint) - Claude Code skills for review, testing, deploys and session memory, with the hooks they use
 - [wondelai/skills](https://github.com/wondelai/skills) - Wondel.ai Skills: 67 skills applying business, design and engineering books
+- [Obviously-Not/patent-skills](https://github.com/Obviously-Not/patent-skills) - 22 patent skills: invention discovery, prior art research, draft checks, and Office action review
 </details>
 
 ---
