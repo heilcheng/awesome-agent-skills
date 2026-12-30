@@ -942,6 +942,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 ---
 
 - [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) - Social media marketing skills for 7 platforms: corpus-validated hooks, humanizer, audience insights
+- [apenugon/chronovm](https://github.com/apenugon/chronovm) - Orchestrate parallel coding-agent swarms in ~2 ms KVM microVMs with 50 ms 3-way merge & MCP.
 
 ## Skill Quality Standards
 
