@@ -749,7 +749,8 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [kodaforge/fable5-mode](https://github.com/kodaforge/fable5-mode) - Claude Code skill and guard hooks for plan gates, self-verification, and sub-agent routing
 - [YuqingNicole/variant-design-skill](https://github.com/YuqingNicole/variant-design-skill) - Turns one brief into three comparable UI directions (A/B/C), with snapshot undo and UX review
 - [ops0-ai/oxid](https://github.com/ops0-ai/oxid/tree/main/integrations/claude-code/oxid) - Run Terraform and OpenTofu with per-resource locks, stale-plan checks and run history
-- [wasabihu/sessfork](https://github.com/wasabihu/sessfork/tree/main/skills/sessfork) - Rust CDP MCP browser server with user-authorized Chrome session forking and manual 2FA handoff
+- [wasabihu/sessfork](https://github.com/wasabihu/sessfork/tree/main/skills/sessfork) - Pure Rust CDP MCP browser server with allowlisted Chrome session forking and zero focus theft.
+
 </details>
 
 <details>
