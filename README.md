@@ -852,6 +852,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [video-db/skills](https://github.com/video-db/skills) - VideoDB lets an AI agent watch, search and clip video. Works in Claude, ChatGPT, Claude Code, Cursor and any MCP client.
 - [obendidi/trackflow](https://github.com/obendidi/trackflow/tree/main/skills/trackflow) - Local Apache-2.0 ONNX people/object tracking, track search, line counting, and Parquet export
 - [tasteray/skills](https://github.com/tasteray/skills) - Uncover user taste through conversation and explain culture picks across movies, books, and games
+- [oaze-aigc/wechat-official-account-ops-skill](https://github.com/oaze-aigc/wechat-official-account-ops-skill) - Run a WeChat Official Account end to end in Muse; admin QR scan required to publish
 </details>
 
 <details>
