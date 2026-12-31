@@ -831,6 +831,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [kiselas/every-frame-is-code](https://github.com/kiselas/every-frame-is-code) - Films, explainers and vertical shorts drawn in code and rendered to MP4
 - [Viprasol-Tech/claude-video-editing-skills](https://github.com/Viprasol-Tech/claude-video-editing-skills) - Cut, caption, grade and deliver reels, vlogs and podcasts locally with FFmpeg and Whisper
 - [Will-hxw/drawio-diagram-builder](https://github.com/Will-hxw/drawio-diagram-builder/tree/main/skills/drawio-diagram-builder) - Author editable draw.io scientific figures with offline 3x PNG, LaTeX PDF, and SVG export
+- [blotato/contentskills](https://github.com/blotato/contentskills) - Make short vertical videos on your computer; write and grade posts; schedule via Blotato
 </details>
 
 <details>
