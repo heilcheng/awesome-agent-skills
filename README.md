@@ -749,6 +749,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [kodaforge/fable5-mode](https://github.com/kodaforge/fable5-mode) - Claude Code skill and guard hooks for plan gates, self-verification, and sub-agent routing
 - [YuqingNicole/variant-design-skill](https://github.com/YuqingNicole/variant-design-skill) - Turns one brief into three comparable UI directions (A/B/C), with snapshot undo and UX review
 - [ops0-ai/oxid](https://github.com/ops0-ai/oxid/tree/main/integrations/claude-code/oxid) - Run Terraform and OpenTofu with per-resource locks, stale-plan checks and run history
+- [Undertone0809/cublet](https://github.com/Undertone0809/Cublet/tree/main/skills/cublet) - Diagnose macOS disk growth and reclaim verified rebuildable dev caches via local MCP
 </details>
 
 <details>
