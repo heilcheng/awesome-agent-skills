@@ -912,6 +912,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [cuongducle/community-demand-prospecting-skill](https://github.com/cuongducle/community-demand-prospecting-skill) - Repo audit, market research, positioning, and community outreach planning
 - [DougTrajano/pydantic-ai-skills](https://github.com/DougTrajano/pydantic-ai-skills) - Pydantic AI integration
 - [gotalab/skillport](https://github.com/gotalab/skillport) - Skills distribution via CLI or MCP
+- [hsinbsj/electrical-skills](https://github.com/hsinbsj/electrical-skills) - 10 industrial electrical skills: VFD fault codes for 15 brands, servo/motion troubleshooting, PLC and motor control, cable sizing, power calculation, and safety red lines
 - [karanb192/awesome-claude-skills](https://github.com/karanb192/awesome-claude-skills) - 50+ verified skills for Claude Code and Claude.ai
 - [MoizIbnYousaf/ai-agent-skills](https://github.com/MoizIbnYousaf/ai-agent-skills) - SkillCreator.ai collection with CLI installer
 - [OmidZamani/dspy-skills](https://github.com/OmidZamani/dspy-skills) - Skills for DSPy framework
