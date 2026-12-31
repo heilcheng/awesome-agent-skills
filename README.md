@@ -749,6 +749,8 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [kodaforge/fable5-mode](https://github.com/kodaforge/fable5-mode) - Claude Code skill and guard hooks for plan gates, self-verification, and sub-agent routing
 - [YuqingNicole/variant-design-skill](https://github.com/YuqingNicole/variant-design-skill) - Turns one brief into three comparable UI directions (A/B/C), with snapshot undo and UX review
 - [ops0-ai/oxid](https://github.com/ops0-ai/oxid/tree/main/integrations/claude-code/oxid) - Run Terraform and OpenTofu with per-resource locks, stale-plan checks and run history
+- [aw3703/llm-json-healer](https://github.com/aw3703/batchin-public/tree/main/skills/llm-json-healer) - Repair malformed LLM JSON outputs and validate schemas locally in Python or TypeScript.
+- [aw3703/batch-jsonl-validator](https://github.com/aw3703/batchin-public/tree/main/skills/batch-jsonl-validator) - Validate, shard, and cost-estimate Batch API JSONL payloads offline before submission.
 </details>
 
 <details>
@@ -869,6 +871,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [ivan-magda/swift-security-skill](https://github.com/ivan-magda/swift-security-skill) - Keychain, biometric auth, CryptoKit and Secure Enclave guidance for Apple platform code
 - [mountain-beaver/vps-forge](https://github.com/mountain-beaver/vps-forge/tree/main/skills/vps-forge) - Set up, harden and audit Debian/Ubuntu servers, with timed rollback of SSH changes
 - [hermes-labs-ai/little-canary](https://github.com/hermes-labs-ai/little-canary/tree/main/skills/little-canary) - Replay recorded model responses offline to check prompt injection screening decisions
+- [aw3703/zdr-secret-guard](https://github.com/aw3703/batchin-public/tree/main/skills/zdr-secret-guard) - Redact API keys and PII locally, race hedged streams, and enforce X-BatchIn-ZDR headers.
 </details>
 
 <details>
