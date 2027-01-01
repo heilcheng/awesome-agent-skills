@@ -616,6 +616,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [nishkarsh-shah/prompt-master](https://github.com/nishkarsh-shah/prompt-master) - Prompt improver for Claude and ChatGPT that suggests a model and effort level
 - [arpitpatel25/read-documents](https://github.com/arpitpatel25/ReadAnyDoc/tree/main/plugins/readanydoc-skills/skills/read-documents) - Read PDFs, scans and Office files into Markdown or cited JSON, using your own model key
 - [likamrat/html-slides-editorial](https://github.com/likamrat/skills/tree/main/skills/presentations/html-slides-editorial) - Turn notes into offline HTML slides with charts, architecture diagrams and a phone reading view
+- [richardor/freekithub-skill](https://github.com/richardor/freekithub-skill) - Agent skill (`SKILL.md`) and stateless remote/local MCP server (`https://freekithub.com/mcp`) with 22 dev/text/JSON i18n/SRT translation tools and privacy-first routing across 80 browser tools in 19 languages
 </details>
 
 <details>
