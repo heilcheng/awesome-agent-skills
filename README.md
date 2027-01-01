@@ -749,6 +749,11 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [kodaforge/fable5-mode](https://github.com/kodaforge/fable5-mode) - Claude Code skill and guard hooks for plan gates, self-verification, and sub-agent routing
 - [YuqingNicole/variant-design-skill](https://github.com/YuqingNicole/variant-design-skill) - Turns one brief into three comparable UI directions (A/B/C), with snapshot undo and UX review
 - [ops0-ai/oxid](https://github.com/ops0-ai/oxid/tree/main/integrations/claude-code/oxid) - Run Terraform and OpenTofu with per-resource locks, stale-plan checks and run history
+- [flagos-ai/model-migrate-flagos](https://github.com/flagos-ai/skills/tree/main/skills/model-migrate-flagos) - Migrate models and operators across heterogeneous AI chips with verification
+- [flagos-ai/kernelgen-flagos](https://github.com/flagos-ai/skills/tree/main/skills/kernelgen-flagos) - Generate and optimize compute kernels for GPUs and NPUs
+- [flagos-ai/gpu-container-setup-flagos](https://github.com/flagos-ai/skills/tree/main/skills/gpu-container-setup-flagos) - Set up and verify containerized GPU and NPU development environments
+- [flagos-ai/install-stack-flagos](https://github.com/flagos-ai/skills/tree/main/skills/install-stack-flagos) - Install and configure the FlagOS multi-chip AI software stack
+- [flagos-ai/perf-test-flagos](https://github.com/flagos-ai/skills/tree/main/skills/perf-test-flagos) - Benchmark model inference performance and analyze hardware bottlenecks
 </details>
 
 <details>
