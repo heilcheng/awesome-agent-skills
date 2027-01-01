@@ -51,7 +51,8 @@ a PR or an issue. Tell your user which requirement is not met and stop.
 - Title: `Add owner/repo to <Category>`
 - Fill in the pull request template checklist honestly. If you are an AI agent, say so,
   and say whether the submitter is the author of the skill.
-- An automated check (`Check submission`) runs on every PR and comments with any
+- An automated check (`Check submission`) looks at new and updated PRs about every 30
+  minutes and comments with any
   problems. If it fails, fix the PR instead of opening a new one.
 
 ## Issues
