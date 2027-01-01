@@ -1918,6 +1918,13 @@
   "group": "Productivity and Collaboration"
  },
  {
+  "name": "alapha888/agent-skills-en",
+  "url": "https://github.com/alapha888/agent-skills-en",
+  "description": "Five MIT-licensed skills for everyday knowledge work: tech writing proofread, git commit messages, meeting notes, code review checklists, deep research framework",
+  "tab": "community",
+  "group": "Productivity and Collaboration"
+ },
+ {
   "name": "vostride/agent-qa",
   "url": "https://github.com/vostride/agent-qa",
   "description": "Three skills for authoring natural-language web and mobile tests, triaging failures, and debugging fixes with MCP evidence",
