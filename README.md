@@ -616,6 +616,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [nishkarsh-shah/prompt-master](https://github.com/nishkarsh-shah/prompt-master) - Prompt improver for Claude and ChatGPT that suggests a model and effort level
 - [arpitpatel25/read-documents](https://github.com/arpitpatel25/ReadAnyDoc/tree/main/plugins/readanydoc-skills/skills/read-documents) - Read PDFs, scans and Office files into Markdown or cited JSON, using your own model key
 - [likamrat/html-slides-editorial](https://github.com/likamrat/skills/tree/main/skills/presentations/html-slides-editorial) - Turn notes into offline HTML slides with charts, architecture diagrams and a phone reading view
+- [ryanduguid/australian-accounting-skills](https://github.com/ryanduguid/australian-accounting-skills) - 130 agent skills for Australian accountants: BAS, close, payroll, FBT, Div 7A and trust workpapers
 </details>
 
 <details>
