@@ -843,6 +843,7 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [foreverse-app/character-card-skills](https://github.com/foreverse-app/character-card-skills) - Roleplay character card authoring skills (EN/ZH), style-anchor fusion, and AI-flavor detectors
 - [ilyautov/humanizer-ru](https://github.com/ilyautov/humanizer-ru/tree/main/skills/humanizer-ru) - Edit Russian drafts and flag changes to dates, numbers and names between revisions
 - [Aboudjem/humanizer-skill](https://github.com/Aboudjem/humanizer-skill) - Finds 55 AI-sounding writing habits, rewrites in one of five voices, optional 0-100 score
+- [naheel0/dev-skills](https://github.com/naheel0/dev-skills) - Nine skills for planning, drafting, humanizing, and auditing dev.to posts
 </details>
 
 <details>
