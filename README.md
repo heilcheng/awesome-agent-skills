@@ -354,6 +354,9 @@ Install from [Simon-He95/markstream-vue](https://github.com/Simon-He95/markstrea
 
 ### Business, Productivity & Marketing
 
+#### Skills by WigTryAI
+- [qq41761439/wigtryai-affiliate-skill](https://github.com/qq41761439/wigtryai-affiliate-skill) - Agent Skill (skill.md) for the WigTryAI virtual wig and hairstyle try-on platform: reads live program terms, joins via no-code link or anonymous API registration, creates tracked links and reads performance stats over Remote MCP (wigtryai.com/api/mcp, OAuth 2.1 + PKCE) or the REST API.
+
 #### Skills by Stripe
 - [stripe/stripe-best-practices](https://github.com/stripe/ai/tree/main/skills/stripe-best-practices) - Best practices for building Stripe integrations
 - [stripe/upgrade-stripe](https://github.com/stripe/ai/tree/main/skills/upgrade-stripe) - Upgrade Stripe SDK and API versions
